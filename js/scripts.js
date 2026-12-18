@@ -1,7 +1,7 @@
 /* /js/scripts.js in github Silus-Counter-Muzz making silus-counter-muzz.bauska.org */
-/* July 13, 2026 = ## (## hours approx) */
-let counter = 0;
-/* ##,### from month dd (hours worked)
+/* Dec 16, 2026 = 5,000 ( xx hours) */
+let counter = 5000;
+/* 5,000 from Dec 16 (hours worked)
   all times are approximate. */
 
 function count() {
